@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vedant Payghan - Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Use the Inter font, a clean choice for professional sites */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0F172A; /* slate-900 */
+            color: #CBD5E1; /* slate-300 */
+        }
+
+        /* Smooth scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Header glassmorphism effect */
+        .glass-header {
+            background-color: rgba(15, 23, 42, 0.8); /* slate-900 with opacity */
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid #1E293B; /* slate-800 */
+        }
+        
+        /* Typing effect animation */
+        .typing-cursor {
+            display: inline-block;
+            width: 10px;
+            height: 2rem;
+            background-color: #38BDF8; /* sky-400 */
+            animation: blink 1s infinite;
+            margin-left: 4px;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* On-scroll reveal animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s, transform 0.8s;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Custom gradient for titles */
+        .text-gradient {
+            background: linear-gradient(to right, #38BDF8, #A78BFA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Skill card styling */
+        .skill-card {
+            background-color: #1E293B; /* slate-800 */
+            border: 1px solid #334155; /* slate-700 */
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Active Nav Link Styling */
+        .nav-link.active {
+            color: #38BDF8; /* sky-400 */
+        }
+
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header Section -->
+    <header class="glass-header sticky top-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white tracking-wider">PORTFOLIO</a>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold">
+                <a href="#home" class="nav-link text-slate-300 hover:text-sky-400 transition-colors">Home</a>
+                <a href="#about" class="nav-link text-slate-300 hover:text-sky-400 transition-colors">About</a>
+                <a href="#skills" class="nav-link text-slate-300 hover:text-sky-400 transition-colors">Skills</a>
+                <a href="#projects" class="nav-link text-slate-300 hover:text-sky-400 transition-colors">Projects</a>
+                <a href="#contact" class="nav-link text-slate-300 hover:text-sky-400 transition-colors">Contact</a>
+            </div>
+            <!-- Mobile Menu Button (optional, for smaller screens) -->
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-8">
+        <!-- Home Section -->
+        <section id="home" class="min-h-screen flex flex-col justify-center text-center -mt-16">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-4 reveal">Hi, I'm Vedant  Payghan</h1>
+            <h2 class="text-3xl md:text-4xl text-slate-300 mb-8 reveal" style="transition-delay: 200ms;">
+                I'm a <span id="typing-text" class="text-gradient font-bold"></span><span class="typing-cursor"></span>
+            </h2>
+            <div class="reveal" style="transition-delay: 400ms;">
+                 <a href="#projects" class="bg-sky-500 text-white font-semibold py-3 px-8 rounded-lg hover:bg-sky-600 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-sky-500/20">
+                    See My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-24 reveal">
+            <h2 class="text-4xl font-bold text-center mb-12 text-white">About Me</h2>
+            <div class="max-w-3xl mx-auto text-center text-lg text-slate-400 leading-relaxed">
+                <p class="mb-4">
+                    I'm a dedicated and passionate developer with a knack for building beautiful and functional websites. My journey began with a curiosity for how things work on the web, which quickly grew into a passion for coding.
+                </p>
+                <p>
+                    I enjoy the process of turning complex problems into elegant solutions and I'm always eager to learn new technologies and frameworks to expand my skill set. Currently seeking to join a collaborative teams or clubs to contribute, learn, and grow.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="py-24">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white reveal">Tech Stack</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 max-w-5xl mx-auto">
+                <!-- Skill Card: HTML -->
+                <div class="skill-card p-6 flex flex-col items-center rounded-lg reveal">
+                    <svg class="w-16 h-16 mb-4 text-orange-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v18H3V3zm16 16V5H5v14h14zm-4-4h-2v2h-2v-2H9v-2h2v-2h2v2h2v2zm-8-8v2h2V7H7z"/></svg>
+                    <span class="text-lg font-semibold text-white">HTML5</span>
+                </div>
+                 <!-- Skill Card: CSS -->
+                <div class="skill-card p-6 flex flex-col items-center rounded-lg reveal" style="transition-delay: 100ms;">
+                    <svg class="w-16 h-16 mb-4 text-blue-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v18H3V3zm16 16V5H5v14h14zm-4-4H7v-2h8v2zm0-4H7V9h8v2z"/></svg>
+                    <span class="text-lg font-semibold text-white">CSS3</span>
+                </div>
+                <!-- Skill Card: JavaScript -->
+                <div class="skill-card p-6 flex flex-col items-center rounded-lg reveal" style="transition-delay: 200ms;">
+                    <svg class="w-16 h-16 mb-4 text-yellow-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+                    <span class="text-lg font-semibold text-white">JavaScript</span>
+                </div>
+                <!-- Skill Card: Bootstrap -->
+                <div class="skill-card p-6 flex flex-col items-center rounded-lg reveal" style="transition-delay: 300ms;">
+                    <svg class="w-16 h-16 mb-4 text-purple-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-2h2v2h-2zm-1-4V7h4v6h-4z"/></svg>
+                    <span class="text-lg font-semibold text-white">Bootstrap</span>
+                </div>
+                <!-- Skill Card: Java -->
+                <div class="skill-card p-6 flex flex-col items-center rounded-lg reveal" style="transition-delay: 400ms;">
+                     <svg class="w-16 h-16 mb-4 text-red-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M10 4H4c-1.11 0-2 .89-2 2v12c0 1.1.89 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+                    <span class="text-lg font-semibold text-white">Java</span>
+                </div>
+                <!-- Skill Card: C++ -->
+                <div class="skill-card p-6 flex flex-col items-center rounded-lg reveal" style="transition-delay: 500ms;">
+                    <svg class="w-16 h-16 mb-4 text-sky-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M13 13h-2v-2h2v2zm2-2h-2V9h2v2zm0 4h-2v-2h2v2zm-4 0H9v-2h2v2zm-4-4h2V9H9v2zm8-2V7h2v2h-2zM9 7h2v2H9V7zM7 9H5v2h2V9zm12 6h-2v-2h2v2zm-4 4h-2v-2h2v2zm4 0h-2v-2h2v2zm-8 0h-2v-2h2v2z"/></svg>
+                    <span class="text-lg font-semibold text-white">C++</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24">
+            <h2 class="text-4xl font-bold text-center mb-16 text-white reveal">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <!-- Project 1 -->
+                <div class="skill-card rounded-lg overflow-hidden reveal">
+                    <img src="https://placehold.co/600x400/0F172A/38BDF8?text=Project+One" alt="Project 1" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-white">Portfolio Website</h3>
+                        <p class="text-slate-400 mb-4">A professional portfolio (this site!) featuring a dark theme, animations, and a responsive design to showcase my web development abilities.</p>
+                        <a href="#" class="font-semibold text-sky-400 hover:text-sky-300 transition-colors">View Code &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="skill-card rounded-lg overflow-hidden reveal" style="transition-delay: 200ms;">
+                     <img src="https://placehold.co/600x400/0F172A/A78BFA?text=Project+Two" alt="Project 2" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2 text-white">College Info Site</h3>
+                        <p class="text-slate-400 mb-4">A foundational project building a static website, which taught me core principles of HTML, CSS, and site structure.</p>
+                        <a href="#" class="font-semibold text-sky-400 hover:text-sky-300 transition-colors">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 text-center reveal">
+            <h2 class="text-4xl font-bold mb-4 text-white">Let's Connect</h2>
+            <p class="text-lg text-slate-400 mb-8 max-w-2xl mx-auto">
+                I'm actively seeking opportunities to contribute and learn. If you have a project in mind or just want to chat, my inbox is always open.
+            </p>
+            <a href="mailto:youremail@example.com" class="bg-sky-500 text-white font-semibold py-3 px-8 rounded-lg hover:bg-sky-600 transition-all duration-300 transform hover:scale-105 shadow-lg shadow-sky-500/20">
+                Email Me
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-6 text-center">
+        <p class="text-slate-400">&copy; 2025 Vedant P. Payghan - Built with Passion.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // --- TYPING ANIMATION ---
+            const typingText = document.getElementById('typing-text');
+            const words = ["Web Developer", "Creative Coder", "Problem Solver", "Student"];
+            let wordIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+
+            function type() {
+                const currentWord = words[wordIndex];
+                if (isDeleting) {
+                    typingText.textContent = currentWord.substring(0, charIndex--);
+                } else {
+                    typingText.textContent = currentWord.substring(0, charIndex++);
+                }
+
+                let typeSpeed = isDeleting ? 100 : 200;
+
+                if (!isDeleting && charIndex === currentWord.length) {
+                    typeSpeed = 2000; // Pause at end of word
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    wordIndex = (wordIndex + 1) % words.length;
+                    typeSpeed = 500; // Pause before new word
+                }
+
+                setTimeout(type, typeSpeed);
+            }
+
+            type();
+
+            // --- ON-SCROLL REVEAL ANIMATION ---
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+            
+            // --- SCROLLSPY FOR NAV LINKS ---
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.4
+            };
+
+            const scrollSpyObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href').substring(1) === entry.target.id) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => scrollSpyObserver.observe(section));
+            
+            // Set home link active by default
+            const homeLink = document.querySelector('a[href="#home"]');
+            homeLink.classList.add('active');
+
+        });
+    </script>
+</body>
+</html>
+
